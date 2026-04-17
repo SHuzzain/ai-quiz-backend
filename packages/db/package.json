@@ -1,0 +1,26 @@
+{
+  "name": "@backend/db",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@backend/env": "workspace:*",
+    "dotenv": "catalog:",
+    "pg": "^8.20.0",
+    "sequelize": "^6.37.8",
+    "sequelize-typescript": "^2.1.6",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@backend/tsconfig": "workspace:*",
+    "@types/pg": "^8.20.0",
+    "typescript": "^6.0.2"
+  }
+}

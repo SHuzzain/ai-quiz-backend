@@ -1,0 +1,30 @@
+{
+  "name": "@backend/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@backend/auth": "workspace:*",
+    "@backend/db": "workspace:*",
+    "@backend/env": "workspace:*",
+    "@trpc/client": "catalog:",
+    "@trpc/server": "catalog:",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@backend/tsconfig": "workspace:*",
+    "@playwright/test": "catalog:",
+    "@types/express": "catalog:",
+    "playwright": "catalog:",
+    "typescript": "^6.0.2"
+  }
+}

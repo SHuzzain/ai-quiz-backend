@@ -1,0 +1,30 @@
+{
+  "name": "backend",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:kid-learns-api": "turbo -F @backend/kid-learns-api dev",
+    "dev:kid-learns-web": "turbo -F kid-learns-web dev",
+    "db:push": "turbo -F @backend/db db:push",
+    "db:studio": "turbo -F @backend/db db:studio"
+  },
+  "dependencies": {
+    "@backend/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@backend/tsconfig": "workspace:*",
+    "@types/node": "catalog:",
+    "turbo": "^2.9.4",
+    "typescript": "^6.0.2"
+  },
+  "packageManager": "pnpm@10.6.5"
+}
